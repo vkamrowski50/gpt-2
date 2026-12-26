@@ -1,0 +1,13 @@
+# environment
+.venv/
+
+# datasets and outputs (any folder named data, anywhere)
+data/
+*.pth
+*.pt
+*.pkl
+
+# Python and OS clutter
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
